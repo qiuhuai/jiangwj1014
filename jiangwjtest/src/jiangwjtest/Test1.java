@@ -2,7 +2,7 @@ package jiangwjtest;
 
 public class Test1 {
 	public static void main (String args[]) {
-	 System.out.println("334");
+	 System.out.println("3345");
 	}
 
 }
